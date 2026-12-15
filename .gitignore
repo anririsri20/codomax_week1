@@ -1,0 +1,9 @@
+.vscode/
+numpy_practice*.py
+reports/
+student_report.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
